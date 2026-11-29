@@ -1,0 +1,7 @@
+src/build/
+src/*.obj
+src/*.exp
+src/*.lib
+__pycache__/
+dist/
+tools/release_tool_settings.json
