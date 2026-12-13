@@ -1,0 +1,16 @@
+src/build/
+src/*.obj
+src/*.exp
+src/*.lib
+__pycache__/
+dist/
+tools/release_tool_settings.json
+srallypc/build/
+combined/build/
+srallypc/*.exp
+srallypc/*.lib
+srallypc/*.obj
+
+# private: pack-making and release tools (kept on this PC only)
+tools/
+Release tool.bat
