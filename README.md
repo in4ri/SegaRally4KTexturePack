@@ -18,12 +18,12 @@ Get them from [Releases](../../releases).
 
 ### What works where
 
-| | 3D textures | HUD / 2D graphics |
+| | 3D textures | HUD / GUI graphics |
 |---|---|---|
 | Wanszai's native port `segarally.exe` (tested with 1.0.0b / 1.0.0c) | yes | yes |
-| Wanszai's decompiled port `srally_pc.exe` | yes, including the port's own Sega Rally 2 Stratos and Lakeside course-select card (IDs starting `F0`) | yes - the same HUD folder (tested on the race HUD, title, rankings and attract screens; the labels TOTAL TIME / POSITION / BEST TIME and the best-times table stay original, as no HD art matches them yet) |
-| Model 2 Emulator | yes - the pack is made and checked in it, in its `.pat` format | no - the emulator has no way to replace 2D graphics |
-| Port0r | yes - it loads `.pat` packs (earlier versions of this pack were used with it; this version not tested there yet) | no - no way to replace 2D graphics |
+| Wanszai's decompiled port `srally_pc.exe` | yes | yes |
+| Model 2 Emulator | yes - the pack is made and checked in it, in its `.pat` format | not yet |
+| Port0r | yes - it loads `.pat` packs (earlier versions of this pack were used with it; this version not tested there yet) | not yet |
 
 ## Install
 
@@ -36,7 +36,7 @@ it. Start the game as usual. To uninstall, delete `d3d11.dll`, `d3d11proxy.ini`,
 emulator's `scripts` folder. Besides the HD images and `srallyc.pat` / `srallycb.pat`, it
 holds the emulator's own texture-replacement files (`mode_*.ps`, `*.lua`, `model2lua.txt`).
 
-**Port0r:** put the zip in Port0r's `hd` folder.
+**Port0r:** download the .zip and run Port0r Rally, then point the launcher to the .zip and it'll put the contents into it's installation folder within %AppData%.
 
 ## What `d3d11.dll` does
 
@@ -53,8 +53,7 @@ It is in full in the README inside the download; in short:
   disk) for the speedometer needle, gear-box digits and fades.
 - It reads only `d3d11proxy.ini` and the pack folder and writes only `d3d11proxy.log`. No
   internet, no other files, no registry, nothing installed.
-- Optional and off by default: capture tools for pack makers, and cheats (which change the
-  game's memory). See `d3d11proxy.ini`.
+- Optional and off by default: cheats (which change the game's memory). See `d3d11proxy.ini`.
 
 The release notes list the SHA-256 checksum of each `d3d11.dll`.
 
